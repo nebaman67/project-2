@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meba Hotel | Modern Comfort in Addis Ababa</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts - Inter & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .animate-fadeIn {
+      animation: fadeIn 0.2s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-white text-neutral-900 font-sans antialiased selection:bg-red-600 selection:text-white">
+
+  <header class="sticky top-0 z-50 bg-[#111111]/95 backdrop-blur-md text-white border-b border-neutral-800 shadow-lg">
+    <!-- Top Utility Bar -->
+    <div class="bg-neutral-900 text-xs py-2 px-4 border-b border-neutral-800 text-neutral-400">
+      <div class="max-w-7xl mx-auto flex justify-between items-center">
+        <div class="flex items-center space-x-6">
+          <span class="flex items-center gap-1.5">
+            <i class="fa-solid fa-location-dot text-red-500 text-[12px]"></i> 
+            XP9W+H5F Mebrat Condominium, Addis Ababa
+          </span>
+          <a href="tel:+251911172074" class="hidden sm:flex items-center gap-1.5 hover:text-white transition-colors">
+            <i class="fa-solid fa-phone text-red-500 text-[12px]"></i> 
+            +251 911 172 074
+          </a>
+        </div>
+        <div class="flex items-center space-x-4">
+          <span class="text-neutral-400 font-medium">Welcome to Meba Hotel</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo Section -->
+        <div class="flex-1 flex justify-start">
+          <a href="#" class="flex items-center space-x-2 sm:space-x-3 group">
+            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center text-white font-serif font-bold text-lg sm:text-xl shadow-md group-hover:scale-105 transition-transform">
+              M
+            </div>
+            <div class="flex flex-col">
+              <span class="font-serif text-base sm:text-xl font-bold tracking-wider text-white">MEBA HOTEL</span>
+              <span class="text-[9px] sm:text-[10px] tracking-widest text-red-500 uppercase font-sans">Addis Ababa</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Centered HOME Navigation -->
+        <nav class="flex-1 flex justify-center">
+          <a 
+            href="#" 
+            className="text-white font-serif uppercase tracking-widest text-xs sm:text-sm font-semibold border-b-2 border-red-500 pb-1 hover:text-red-400 transition-colors"
+          >
+            HOME
+          </a>
+        </nav>
+
+        <!-- Right Action Button -->
+        <div class="flex-1 flex justify-end">
+          <button 
+            onclick="openBookingModal()"
+            class="bg-red-600 hover:bg-red-700 text-white px-3 py-2 sm:px-6 sm:py-2.5 rounded-none font-sans font-semibold text-[10px] sm:text-xs tracking-widest uppercase transition-all duration-300 shadow-md hover:shadow-red-600/30 active:scale-95 whitespace-nowrap cursor-pointer"
+          >
+            BOOK NOW
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative h-[85vh] min-h-[550px] flex items-center justify-center bg-neutral-950 text-white overflow-hidden">
+      <!-- Background Image with Dark Gradient Overlay -->
+      <div 
+        class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 scale-105"
+        style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=80')"
+      >
+        <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/60 to-neutral-900/40"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-5xl mx-auto px-4 text-center flex flex-col items-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-600/20 border border-red-500/40 backdrop-blur-md mb-6">
+          <i class="fa-solid fa-wand-magic-sparkles text-red-400 text-xs"></i>
+          <span class="text-xs uppercase tracking-widest text-red-300 font-semibold">Luxury & Comfort in Addis Ababa</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-tight drop-shadow-md">
+          Welcome to <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-red-500 to-amber-200">Meba Hotel</span>
+        </h1>
+        
+        <p class="text-base sm:text-xl text-neutral-300 font-light max-w-2xl mb-10 tracking-wide leading-relaxed">
+          THE PLACE WHERE YOU ARE LOOKING FOR
+        </p>
+
+        <!-- Direct Booking Call to Action -->
+        <div class="w-full max-w-md bg-neutral-900/90 backdrop-blur-xl p-3 sm:p-4 rounded-xl border border-neutral-700/60 shadow-2xl">
+          <button 
+            onclick="openBookingModal()"
+            class="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-serif uppercase tracking-widest py-4 px-8 rounded-lg font-bold text-sm shadow-xl hover:shadow-red-600/40 transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-3 cursor-pointer"
+          >
+            <span>BOOK YOUR STAY NOW</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white text-neutral-900">
+      <div class="max-w-4xl mx-auto px-4 text-center">
+        <div class="inline-block w-12 h-1 bg-red-600 mb-6 rounded-full"></div>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-wide uppercase mb-4">
+          WELCOME TO MEBA HOTEL
+        </h2>
+        <p class="text-neutral-500 italic font-serif mb-8 text-lg">
+          Experience world-class hospitality, tranquil accommodations, and modern amenities in the heart of Addis Ababa.
+        </p>
+        <p class="text-neutral-600 leading-relaxed font-sans text-base max-w-2xl mx-auto">
+          Meba Hotel blends contemporary design with authentic Ethiopian warmth. Situated conveniently at Mebrat Condominium, we offer refined rooms, exceptional service, and direct access to top city attractions.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-neutral-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <span class="text-red-600 font-serif font-bold text-xs uppercase tracking-widest">ACCOMMODATIONS</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-neutral-900 mt-2">OUR FEATURED ROOMS</h2>
+          <div class="w-16 h-0.5 bg-red-600 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Room Card 1 -->
+          <div class="bg-white border border-neutral-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group">
+            <div class="relative overflow-hidden h-64">
+              <img 
+                src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" 
+                alt="Deluxe Executive Suite" 
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute top-4 right-4 bg-neutral-900/90 text-white px-3 py-1 font-serif text-sm font-bold shadow-lg">
+                <span class="text-red-400">14,000 ETB</span> / night
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-neutral-900 mb-4 group-hover:text-red-600 transition-colors">
+                  Deluxe Executive Suite
+                </h3>
+                <ul class="space-y-2 mb-6 text-sm text-neutral-600">
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>King Size Bed</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>City View Balcony</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>High-Speed Wi-Fi</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>Complimentary Breakfast</span></li>
+                </ul>
+              </div>
+              <button 
+                onclick="openBookingModal('Deluxe Executive Suite')"
+                class="w-full bg-neutral-900 hover:bg-red-600 text-white py-3 font-serif uppercase tracking-widest text-xs font-semibold transition-colors duration-300 cursor-pointer"
+              >
+                BOOK THIS ROOM
+              </button>
+            </div>
+          </div>
+
+          <!-- Room Card 2 -->
+          <div class="bg-white border border-neutral-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group">
+            <div class="relative overflow-hidden h-64">
+              <img 
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" 
+                alt="Superior Double Room" 
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute top-4 right-4 bg-neutral-900/90 text-white px-3 py-1 font-serif text-sm font-bold shadow-lg">
+                <span class="text-red-400">11,000 ETB</span> / night
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-neutral-900 mb-4 group-hover:text-red-600 transition-colors">
+                  Superior Double Room
+                </h3>
+                <ul class="space-y-2 mb-6 text-sm text-neutral-600">
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>Queen Bed</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>Workspace</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>24/7 Room Service</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>Smart TV</span></li>
+                </ul>
+              </div>
+              <button 
+                onclick="openBookingModal('Superior Double Room')"
+                class="w-full bg-neutral-900 hover:bg-red-600 text-white py-3 font-serif uppercase tracking-widest text-xs font-semibold transition-colors duration-300 cursor-pointer"
+              >
+                BOOK THIS ROOM
+              </button>
+            </div>
+          </div>
+
+          <!-- Room Card 3 -->
+          <div class="bg-white border border-neutral-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group">
+            <div class="relative overflow-hidden h-64">
+              <img 
+                src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80" 
+                alt="Standard Comfort Room" 
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute top-4 right-4 bg-neutral-900/90 text-white px-3 py-1 font-serif text-sm font-bold shadow-lg">
+                <span class="text-red-400">8,000 ETB</span> / night
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-neutral-900 mb-4 group-hover:text-red-600 transition-colors">
+                  Standard Comfort Room
+                </h3>
+                <ul class="space-y-2 mb-6 text-sm text-neutral-600">
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>Single Bed</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>Modern Bathroom</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>High-Speed Wi-Fi</span></li>
+                  <li class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-red-500 text-xs"></i> <span>Air Conditioning</span></li>
+                </ul>
+              </div>
+              <button 
+                onclick="openBookingModal('Standard Comfort Room')"
+                class="w-full bg-neutral-900 hover:bg-red-600 text-white py-3 font-serif uppercase tracking-widest text-xs font-semibold transition-colors duration-300 cursor-pointer"
+              >
+                BOOK THIS ROOM
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-neutral-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <span class="text-red-500 font-serif font-bold text-xs uppercase tracking-widest">GUEST SERVICES</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">HOTEL AMENITIES</h2>
+          <div class="w-16 h-0.5 bg-red-600 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="p-8 bg-neutral-800/50 border border-neutral-800 hover:border-red-600/50 rounded-none text-center group hover:bg-neutral-800 transition-all duration-300">
+            <div class="w-16 h-16 rounded-full bg-neutral-900 text-red-500 flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all duration-300 text-2xl">
+              <i class="fa-solid fa-wifi"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold mb-2">High-Speed Wi-Fi</h3>
+            <p class="text-neutral-400 text-xs leading-relaxed">Uninterrupted connectivity throughout the hotel.</p>
+          </div>
+
+          <div class="p-8 bg-neutral-800/50 border border-neutral-800 hover:border-red-600/50 rounded-none text-center group hover:bg-neutral-800 transition-all duration-300">
+            <div class="w-16 h-16 rounded-full bg-neutral-900 text-red-500 flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all duration-300 text-2xl">
+              <i class="fa-solid fa-bell"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold mb-2">24/7 Front Desk</h3>
+            <p class="text-neutral-400 text-xs leading-relaxed">Always available to assist with your every need.</p>
+          </div>
+
+          <div class="p-8 bg-neutral-800/50 border border-neutral-800 hover:border-red-600/50 rounded-none text-center group hover:bg-neutral-800 transition-all duration-300">
+            <div class="w-16 h-16 rounded-full bg-neutral-900 text-red-500 flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all duration-300 text-2xl">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold mb-2">Lounge & Dining</h3>
+            <p class="text-neutral-400 text-xs leading-relaxed">Exquisite culinary and beverage selections.</p>
+          </div>
+
+          <div class="p-8 bg-neutral-800/50 border border-neutral-800 hover:border-red-600/50 rounded-none text-center group hover:bg-neutral-800 transition-all duration-300">
+            <div class="w-16 h-16 rounded-full bg-neutral-900 text-red-500 flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all duration-300 text-2xl">
+              <i class="fa-solid fa-car"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold mb-2">Secure Parking</h3>
+            <p class="text-neutral-400 text-xs leading-relaxed">Free on-site parking for all our guests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#111111] text-neutral-400 pt-16 pb-8 px-4 text-sm border-t border-neutral-800">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
+        
+        <!-- Address Block -->
+        <div>
+          <h4 class="text-white font-serif uppercase tracking-widest mb-6 font-bold border-l-2 border-red-600 pl-3">
+            ADDRESS
+          </h4>
+          <ul class="space-y-4 font-sans text-neutral-300">
+            <li class="flex items-start">
+              <i class="fa-solid fa-location-dot mr-3 text-red-500 shrink-0 mt-1"></i>
+              <span>XP9W+H5F Mebrat Condominium,<br />Addis Ababa</span>
+            </li>
+            <li class="flex items-center">
+              <i class="fa-solid fa-phone mr-3 text-red-500 shrink-0"></i>
+              <a href="tel:+251911172074" class="hover:text-red-400 transition-colors">
+                0911172074 (+251 911 172 074)
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Block -->
+        <div>
+          <h4 class="text-white font-serif uppercase tracking-widest mb-6 font-bold border-l-2 border-red-600 pl-3">
+            NEWS LETTER
+          </h4>
+          <p class="text-xs text-neutral-400 mb-4 leading-relaxed">
+            Subscribe to our newsletter to receive the latest updates, special rates, and news from Meba Hotel.
+          </p>
+          
+          <div id="newsletter-success" class="hidden p-3 bg-red-950/60 border border-red-800/80 text-red-300 text-xs rounded mb-2">
+            Thank you for subscribing to Meba Hotel newsletter!
+          </div>
+
+          <form id="newsletter-form" onsubmit="handleNewsletter(event)" class="flex flex-col sm:flex-row gap-2">
+            <input 
+              type="email" 
+              id="newsletter-email"
+              placeholder="Your Email Address..." 
+              required
+              class="bg-neutral-900 border border-neutral-800 text-white text-xs px-4 py-3 flex-1 focus:outline-none focus:border-red-600"
+            />
+            <button 
+              type="submit" 
+              class="bg-red-600 hover:bg-red-700 text-white px-6 py-3 font-serif uppercase text-xs font-bold tracking-widest transition-colors flex items-center justify-center gap-2 shrink-0 cursor-pointer"
+            >
+              <span>SEND</span>
+              <i class="fa-solid fa-paper-plane text-[10px]"></i>
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="border-t border-neutral-800 pt-8 text-center text-xs text-neutral-500 font-sans">
+        <p>© 2026 Meba Hotel. All rights reserved. Mebrat Condominium, Addis Ababa.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-neutral-900 border border-neutral-800 w-full max-w-md p-6 relative text-white shadow-2xl animate-fadeIn">
+      <button 
+        onclick="closeBookingModal()" 
+        class="absolute top-4 right-4 text-neutral-400 hover:text-white cursor-pointer"
+      >
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+      
+      <h3 class="font-serif text-xl font-bold uppercase tracking-wider mb-2 text-white">
+        Direct Room Booking
+      </h3>
+      <p id="modal-selected-room" class="text-xs text-neutral-400 mb-4">
+        Reserve your room at Meba Hotel
+      </p>
+
+      <div id="copied-banner" class="hidden mb-4 p-2.5 bg-emerald-950/80 border border-emerald-600/60 text-emerald-300 text-xs rounded flex items-center gap-2">
+        <i class="fa-solid fa-check text-emerald-400 shrink-0"></i>
+        <span id="copied-banner-text">Booking details copied to clipboard! Initiating call...</span>
+      </div>
+
+      <form onsubmit="handleConfirmBooking(event)" class="space-y-4 text-xs">
+        <div>
+          <label class="block text-neutral-300 font-semibold mb-1">Full Name</label>
+          <input 
+            type="text" 
+            id="booking-name"
+            required 
+            placeholder="John Doe" 
+            class="w-full bg-neutral-800 border border-neutral-700 p-2.5 text-white rounded focus:outline-none focus:border-red-600" 
+          />
+        </div>
+        <div>
+          <label class="block text-neutral-300 font-semibold mb-1">Phone Number</label>
+          <input 
+            type="tel" 
+            id="booking-phone"
+            required 
+            placeholder="0911172074" 
+            class="w-full bg-neutral-800 border border-neutral-700 p-2.5 text-white rounded focus:outline-none focus:border-red-600" 
+          />
+        </div>
+        <div>
+          <label class="block text-neutral-300 font-semibold mb-1">Preferred Check-in Date</label>
+          <input 
+            type="date" 
+            id="booking-date"
+            required 
+            class="w-full bg-neutral-800 border border-neutral-700 p-2.5 text-white rounded focus:outline-none focus:border-red-600" 
+          />
+        </div>
+
+        <button 
+          type="submit" 
+          class="w-full bg-red-600 hover:bg-red-700 text-white font-serif uppercase tracking-widest py-3 font-bold mt-2 flex items-center justify-center gap-2 transition-colors cursor-pointer"
+        >
+          <i class="fa-solid fa-phone"></i>
+          <span>COPY DETAILS & CALL NOW</span>
+        </button>
+
+        <!-- Direct Copy & Call Helper Options -->
+        <div class="pt-3 border-t border-neutral-800 mt-4 space-y-2">
+          <p class="text-[11px] text-neutral-400 text-center">Quick Copy & Contact Options:</p>
+          
+          <div class="flex gap-2">
+            <button
+              type="button"
+              onclick="handleCopySummary()"
+              class="flex-1 bg-neutral-800 hover:bg-neutral-700 text-neutral-200 py-2 px-2 rounded text-[11px] font-medium flex items-center justify-center gap-1.5 transition-colors border border-neutral-700 cursor-pointer"
+            >
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Summary</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="handleCopyPhone()"
+              class="flex-1 bg-neutral-800 hover:bg-neutral-700 text-neutral-200 py-2 px-2 rounded text-[11px] font-medium flex items-center justify-center gap-1.5 transition-colors border border-neutral-700 cursor-pointer"
+            >
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Number</span>
+            </button>
+          </div>
+
+          <div class="text-center pt-1">
+            <a 
+              href="tel:+251911172074" 
+              class="inline-flex items-center gap-1.5 text-red-400 hover:text-red-300 font-bold text-xs underline"
+            >
+              <i class="fa-solid fa-phone"></i>
+              <span>Call directly: 0911172074 (+251 911 172 074)</span>
+            </a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    let activeRoomName = '';
+
+    // Safe clipboard copy function compatible with sandbox environments
+    async function safeCopyText(text) {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (err) {
+        // Fall back to document.execCommand if clipboard API is blocked by policy
+      }
+
+      try {
+        const textArea = document.createElement('textarea');
+        textArea.value = text;
+        textArea.style.position = 'fixed';
+        textArea.style.top = '0';
+        textArea.style.left = '0';
+        textArea.style.width = '2em';
+        textArea.style.height = '2em';
+        textArea.style.padding = '0';
+        textArea.style.border = 'none';
+        textArea.style.outline = 'none';
+        textArea.style.boxShadow = 'none';
+        textArea.style.background = 'transparent';
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        const successful = document.execCommand('copy');
+        document.body.removeChild(textArea);
+        return successful;
+      } catch (fallbackErr) {
+        console.warn('Fallback copy failed:', fallbackErr);
+        return false;
+      }
+    }
+
+    function openBookingModal(roomName) {
+      activeRoomName = roomName || '';
+      const subtitle = document.getElementById('modal-selected-room');
+      if (subtitle) {
+        subtitle.innerText = roomName ? `Selected: ${roomName}` : 'Reserve your room at Meba Hotel';
+      }
+      const modal = document.getElementById('booking-modal');
+      modal.classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById('booking-modal');
+      modal.classList.add('hidden');
+      hideBanner();
+    }
+
+    function showBanner(message) {
+      const banner = document.getElementById('copied-banner');
+      const bannerText = document.getElementById('copied-banner-text');
+      bannerText.innerText = message;
+      banner.classList.remove('hidden');
+      setTimeout(() => {
+        hideBanner();
+      }, 3500);
+    }
+
+    function hideBanner() {
+      const banner = document.getElementById('copied-banner');
+      banner.classList.add('hidden');
+    }
+
+    function getSummaryText() {
+      const name = document.getElementById('booking-name').value || 'N/A';
+      const phone = document.getElementById('booking-phone').value || 'N/A';
+      const date = document.getElementById('booking-date').value || 'N/A';
+      const room = activeRoomName || 'General Booking';
+      return `Meba Hotel Booking Request:\n• Name: ${name}\n• Phone: ${phone}\n• Check-in: ${date}\n• Room: ${room}`;
+    }
+
+    async function handleCopySummary() {
+      const text = getSummaryText();
+      const success = await safeCopyText(text);
+      if (success) {
+        showBanner('Booking summary copied to clipboard!');
+      }
+    }
+
+    async function handleCopyPhone() {
+      const success = await safeCopyText('0911172074');
+      if (success) {
+        showBanner('Hotel phone number copied to clipboard!');
+      }
+    }
+
+    async function handleConfirmBooking(e) {
+      e.preventDefault();
+      const text = getSummaryText();
+
+      await safeCopyText(text);
+      showBanner('Booking details copied to clipboard! Initiating call...');
+
+      const phoneUrl = 'tel:+251911172074';
+
+      setTimeout(() => {
+        try {
+          const anchor = document.createElement('a');
+          anchor.href = phoneUrl;
+          anchor.target = '_top';
+          anchor.rel = 'noopener noreferrer';
+          document.body.appendChild(anchor);
+          anchor.click();
+          document.body.removeChild(anchor);
+        } catch (err) {
+          window.location.href = phoneUrl;
+        }
+      }, 500);
+    }
+
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const emailInput = document.getElementById('newsletter-email');
+      if (emailInput.value) {
+        document.getElementById('newsletter-success').classList.remove('hidden');
+        document.getElementById('newsletter-form').classList.add('hidden');
+      }
+    }
+  </script>
+</body>
+</html>
